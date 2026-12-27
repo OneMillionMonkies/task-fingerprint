@@ -6,8 +6,9 @@ const paint=()=>{const g=cv.getContext('2d');g.setTransform(1,0,0,1,0,0);g.clear
 // a big cloud is drawn less often, so that a slow computer keeps up
 const tick=now=>{const gap=Math.min(.1,(now-was)/1000);if(c&&!still&&!document.hidden&&now-was>(c.n>9000?60:c.n>4000?32:15)){t+=gap*.6;if(!down)yaw+=gap*.04;was=now;paint()}requestAnimationFrame(tick)};
 const line=(p,cls)=>{const e=document.createElement('p');if(cls)e.className=cls;e.textContent=p;$('say').append(e)};
-const read=()=>{const r=Record.open(T.value),next=Chain.make(r?r.text:T.value);opened=r;$('say').textContent='';pick=-1;$('who').innerHTML=who;
- if(r){const bad=Record.check(r,next);line(bad.length?`This is a saved record, and the codes don’t match for: ${bad.join(', ')}. Something in it was changed after it was made.`:`This is a saved record, and its codes match. Compare ${r.stated} with the code on the picture.`)}
+const read=()=>{const r=Record.open(T.value),next=Chain.make(r?r.text:T.value);opened=r;$('say').textContent='';pick=-1; // a saved record turns back into the plain text it was made from, so that a new version can go below it
+ $('who').innerHTML=who;
+ if(r){T.value=r.text+'\n';T.scrollTop=0;const bad=Record.check(r,next);line(bad.length?`This is a saved record, and the codes don’t match for: ${bad.join(', ')}. Something in it was changed after it was made.`:`This is a saved record, and its codes match. Compare ${r.stated} with the code on the picture.`)}
  next.errors.forEach(x=>line(x));next.notes.forEach(x=>line(x,'note'));
  const ok=!next.errors.length;for(const b of ['save','record','words'])$(b).disabled=!ok;if(ok){d=next;c=Cloud.build(d);cv.setAttribute('aria-label',Record.describe(d))}else{d=c=null;cv.setAttribute('aria-label','No cloud yet')}paint()};
 let wait;T.addEventListener('input',()=>{changed=true;clearTimeout(wait);wait=setTimeout(read,350)});
