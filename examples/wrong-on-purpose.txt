@@ -1,0 +1,58 @@
+TITLE: Leave the wrong number on the card
+BY: Ines
+ANSWERS: 1mm.ink/2
+IN SHORT: Ines said and wrote these words. AI cut the first version.
+
+== PIECE: What I told a friend
+WHEN: Saturday, 9:10 AM
+KIND: Message
+ME: ok so there's a recipe card in our bakery that says one cup of salt. it has said one cup of salt for thirty years
+ME: nobody has ever fixed it. you find out it's a spoon because somebody tells you on your first day
+ME: i love that card. if you fix it, nobody has to talk to anybody
+
+== PIECE: The post I'm answering
+WHEN: Sunday, 8:00 AM
+KIND: My note on a post
+LINK: https://1mm.ink/2
+ME: It says you can change your mind later and both versions stay up. I get it. But my card is the opposite, the wrong version is the only one and it works better.
+
+== PIECE: An AI argues with me
+WHEN: Sunday, 8:20 AM
+KIND: Chat with an AI
+AI: What happens on the day that nobody is there to say it's a spoon?
+ME: Then we get very salty bread, once. And whoever made it tells that story for the rest of their life.
+AI: So the card isn't the record. The people are. If they leave, the wrong number is all that's left. Is that a risk you're choosing, or one you haven't noticed?
+ME: haven't noticed, honestly
+
+== KEPT OUT: two messages about someone at work
+
+== VERSION 1
+WHEN: Sunday, 8:35 AM
+FROM: What I told a friend
+WHO: AI
+DID: cut it down
+WHY: I asked for the shortest version of my own words.
+FROM: An AI argues with me
+WHO: AI
+DID: added its own question at the end
+ME: There's a recipe card in our bakery that says one cup of salt. You find out it's a spoon because somebody tells you on your first day.
+AI: Maybe a mistake is only safe while someone is around to explain it.
+
+== PIECE: What I didn't like
+WHEN: Sunday, 8:41 AM
+KIND: Message
+FROM: Version 1
+WHO: Ines
+DID: read it and objected
+ME: the last line is a fortune cookie. i want to say what i'd actually do
+
+== VERSION 2
+WHEN: Sunday, 8:50 AM
+FROM: Version 1
+WHO: Ines
+DID: kept the start and rewrote the end
+WHY: The last line sounded like a fortune cookie.
+FROM: What I didn't like
+FROM: What I told a friend
+ME: There's a recipe card in our bakery that says one cup of salt. You find out it's a spoon because somebody tells you on your first day. If you fix it, nobody has to talk to anybody.
+ME: So I'm leaving the wrong number on the card. But I'm writing "ask someone" next to it.

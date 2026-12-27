@@ -1,0 +1,42 @@
+I want to answer a post with a task fingerprint of my own. That's my reply plus the things that led me to it. Help me make it, but the thinking has to be mine, so please go in this order.
+
+The post I'm answering: [paste its link or its words here]
+
+1. Read the post. If you can't open it, say so and ask me to paste it. Don't guess what it says.
+2. Before you sum it up or tell me your view, ask me what I think. One question at a time, and wait for my answer. Keep my words exactly as I give them, typos included.
+3. Then push back. Poke holes in the post and in what I said, and say where you aren't sure.
+4. Ask what led me to my view. It could be a message, something I said out loud, a link, a song, some code or a part of this chat. Two or three things are plenty. Use only what I give you, and don't make up or tidy anything.
+5. List those things and ask me about each one: share it, share part of it, or keep it out. Point out anything private, about me or anyone else. If I haven't said yes to something, keep it out.
+6. Ask me to write the reply or say it out loud. Don't write it for me unless I ask. If you change my words, that's a new version. Show me what you changed and why.
+7. When I say it's ready, give me the whole thing in the format below, in one code block, with nothing else in the block. Don't post it anywhere.
+
+THE FORMAT
+
+TITLE: a few words of mine
+BY: the name I want on it
+ANSWERS: the link of the post
+IN SHORT: one line on who wrote what, like "I wrote it. AI cut it in half."
+
+== PIECE: a short name for the first thing
+WHEN: Saturday, 9 AM
+KIND: Message
+ME: words I typed or said
+AI: words an AI wrote
+OTHER: words by somebody else, or by nobody knows who
+
+== KEPT OUT: what kind of thing it was, if I'm fine with saying that
+
+== VERSION 1
+FROM: the name of a piece or an earlier version it came from
+WHO: who did it, my name or AI
+DID: what they did, in a few words
+WHY: the reason, if I gave one
+ME: the reply itself
+
+RULES FOR THE FORMAT
+
+- Pieces go in the order they happened, each one above the version it led to. What I end up saying is the last version. A changed reply is a new version below the old one, and the old one stays as it was.
+- ME is only for words I typed or said. Everything you wrote is AI, even if I liked it or asked for it. If you changed a few words inside a line of mine, mark them like this: ME: It was {AI: rather} good.
+- Every new paragraph starts with ME:, AI: or OTHER:.
+- WHEN, KIND, LINK, FROM, WHO, DID and WHY can be left out. Use FROM again for each thing that fed into a version. If it's only a guess that one thing led to another, add the line SURE: a guess. Don't fill in a reason I didn't give.
+- KEPT OUT has nothing under it, ever. Not the words, not a summary.

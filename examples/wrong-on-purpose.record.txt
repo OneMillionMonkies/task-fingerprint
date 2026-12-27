@@ -1,0 +1,134 @@
+TASK FINGERPRINT
+Leave the wrong number on the card
+By Ines
+Answers: 1mm.ink/2
+Code: 0506 0918 (version 2)
+
+Ines said and wrote these words. AI cut the first version.
+Who wrote what is self-reported.
+
+WHAT CARRIED OVER
+
+37 of the last version’s 54 words were already in something shown here.
+- What I told a friend to Version 1: 27 words of 58 carried over. Who: AI. Did: cut it down. Why: I asked for the shortest version of my own words.
+- An AI argues with me to Version 1: written down, with no words to count. Who: AI. Did: added its own question at the end.
+- Version 1 to What I didn't like: written down, with no words to count. Who: Ines. Did: read it and objected.
+- Version 1 to Version 2: 27 words of 40 carried over. Who: Ines. Did: kept the start and rewrote the end. Why: The last line sounded like a fortune cookie.
+- What I didn't like to Version 2: written down, with no words to count.
+- What I told a friend to Version 2: 10 words of 58 carried over.
+One thing was kept out. The words aren’t here, and there’s no code for them.
+
+HOW TO CHECK IT
+
+Each code is the SHA-256 of the lines between BEGIN and END, joined by single line breaks, with none after the last line.
+Or open this whole file in task-fingerprint.html, which works the codes out again and says if one doesn’t match.
+Compare the code at the top with the one on the picture. If somebody changed the words and the codes together, that’s where it shows.
+The title and the lines under it aren’t part of the codes.
+A match shows that nothing changed since the code was made. It doesn’t show that any of it is true.
+
+BEGIN
+TITLE: Leave the wrong number on the card
+BY: Ines
+ANSWERS: 1mm.ink/2
+IN SHORT: Ines said and wrote these words. AI cut the first version.
+END
+
+============================================================
+VERSION 1 AND WHAT CAME IN WITH IT
+
+CODE fd98672934b8a954ecdc7300dab6bba8496f17758ebe0e1a7ed59c077e54733a
+BEGIN
+Version 1
+Version before: none
+1. 3cc6054560516c5629aef17959e508842baa75f8d6ef940e8bdb49247654803c
+2. 6a23044fae9091fba62ab82664b7c8d62fd22607141b07ce0a8eda89d4642f1b
+3. 97778a7cb9306a48a30f4fa530198eb40aeede1455eacd6ad3d420537535f303
+4. Kept out: two messages about someone at work
+5. 794bb81226718ea7f686ea02f87cf14100c40b8bbf9d429105775441e9fd8ea5
+END
+
+CODE 3cc6054560516c5629aef17959e508842baa75f8d6ef940e8bdb49247654803c
+BEGIN
+== PIECE: What I told a friend
+WHEN: Saturday, 9:10 AM
+KIND: Message
+ME: ok so there's a recipe card in our bakery that says one cup of salt. it has said one cup of salt for thirty years
+ME: nobody has ever fixed it. you find out it's a spoon because somebody tells you on your first day
+ME: i love that card. if you fix it, nobody has to talk to anybody
+END
+
+CODE 6a23044fae9091fba62ab82664b7c8d62fd22607141b07ce0a8eda89d4642f1b
+BEGIN
+== PIECE: The post I'm answering
+WHEN: Sunday, 8:00 AM
+KIND: My note on a post
+LINK: https://1mm.ink/2
+ME: It says you can change your mind later and both versions stay up. I get it. But my card is the opposite, the wrong version is the only one and it works better.
+END
+
+CODE 97778a7cb9306a48a30f4fa530198eb40aeede1455eacd6ad3d420537535f303
+BEGIN
+== PIECE: An AI argues with me
+WHEN: Sunday, 8:20 AM
+KIND: Chat with an AI
+AI: What happens on the day that nobody is there to say it's a spoon?
+ME: Then we get very salty bread, once. And whoever made it tells that story for the rest of their life.
+AI: So the card isn't the record. The people are. If they leave, the wrong number is all that's left. Is that a risk you're choosing, or one you haven't noticed?
+ME: haven't noticed, honestly
+END
+
+NO CODE
+BEGIN
+== KEPT OUT: two messages about someone at work
+END
+
+CODE 794bb81226718ea7f686ea02f87cf14100c40b8bbf9d429105775441e9fd8ea5
+BEGIN
+== VERSION 1
+WHEN: Sunday, 8:35 AM
+FROM: What I told a friend
+WHO: AI
+DID: cut it down
+WHY: I asked for the shortest version of my own words.
+FROM: An AI argues with me
+WHO: AI
+DID: added its own question at the end
+ME: There's a recipe card in our bakery that says one cup of salt. You find out it's a spoon because somebody tells you on your first day.
+AI: Maybe a mistake is only safe while someone is around to explain it.
+END
+
+============================================================
+VERSION 2 AND WHAT CAME IN WITH IT
+
+CODE 050609182d0d5da76f7032cb792d1ed676505bbfd7030bbed5383702be75fb60
+BEGIN
+Version 2
+Version before: fd98672934b8a954ecdc7300dab6bba8496f17758ebe0e1a7ed59c077e54733a
+1. 3804a16c4f832c9709187b3482a580833c43aa8ec1339c79cb59a1eaeb3cdf9c
+2. 1810dc64d202d021b9278377bc99fc75daa436477ce8256e2e39671db141f127
+END
+
+CODE 3804a16c4f832c9709187b3482a580833c43aa8ec1339c79cb59a1eaeb3cdf9c
+BEGIN
+== PIECE: What I didn't like
+WHEN: Sunday, 8:41 AM
+KIND: Message
+FROM: Version 1
+WHO: Ines
+DID: read it and objected
+ME: the last line is a fortune cookie. i want to say what i'd actually do
+END
+
+CODE 1810dc64d202d021b9278377bc99fc75daa436477ce8256e2e39671db141f127
+BEGIN
+== VERSION 2
+WHEN: Sunday, 8:50 AM
+FROM: Version 1
+WHO: Ines
+DID: kept the start and rewrote the end
+WHY: The last line sounded like a fortune cookie.
+FROM: What I didn't like
+FROM: What I told a friend
+ME: There's a recipe card in our bakery that says one cup of salt. You find out it's a spoon because somebody tells you on your first day. If you fix it, nobody has to talk to anybody.
+ME: So I'm leaving the wrong number on the card. But I'm writing "ask someone" next to it.
+END

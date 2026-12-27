@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task fingerprint</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+<h1>Make a task fingerprint</h1>
+<p>It’s your reply, plus the things that led you to it, drawn as a cloud of dots. You decide what goes in. This page works without the internet and sends nothing anywhere.</p>
+</header>
+<main>
+<section id="write">
+<h2>Your pieces</h2>
+<p>Ask your own AI to go through it with you, then paste what it gives you here. Or fill it in yourself. What’s below is a made-up example.</p>
+<div class="row"><button id="ask" class="main">Copy the words for my AI</button><button id="blank">Start with a blank one</button><button id="example">Show the example</button></div>
+<label for="text">The text behind the cloud</label>
+<textarea id="text" spellcheck="false" autocomplete="off"></textarea>
+<div class="row"><button id="piece">Add a piece</button><button id="version">Add a version</button><button id="shut">Add something kept out</button><button id="load">Open a file</button><input id="file" type="file" accept=".txt,text/plain" hidden></div>
+<div id="say" role="status"></div>
+</section>
+<section id="see">
+<div class="sky"><canvas id="cloud" role="img" aria-label="The cloud"></canvas></div>
+<p id="who">Each dot is a letter. <span class="h">Cream</span> is a person, <span class="a">blue</span> is AI, <span class="o">gray</span> is someone else or not said. Tap a stream to see which piece it is. Drag to turn it.</p>
+<div class="row"><button id="save" class="main">Save the picture</button><button id="record">Save the record</button><button id="words">Copy words for the picture</button></div>
+<p id="done" role="status"></p>
+<h2>Then reply on X</h2>
+<ol>
+<li>Reply to the post, in your own words, and add the picture.</li>
+<li>Paste the copied words as the picture’s description (alt text), for people and AIs that can’t see it.</li>
+<li>If you want people to look underneath, put the record somewhere with a link. It holds every word above, so read it first.</li>
+</ol>
+</section>
+</main>
+<script>/*DATA*/</script>
+<script>/*CODE*/</script>
+</body>
+</html>
