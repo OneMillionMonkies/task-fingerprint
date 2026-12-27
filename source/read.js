@@ -19,8 +19,9 @@ const read=raw=>{
   if(!f){if((m=line.match(TOP)))top[m[1].toLowerCase()==='in short'?'short':m[1].toLowerCase()]=m[2].replace(/^\*+\s*|\*+$/g,'');else lost++;continue}
   if(f.out){f.spill=true;continue}
   if((m=line.match(WHO))){by=SAID[m[1].toLowerCase()];if(m[2])f.p.push({by,r:runs(m[2],by)});continue}
-  if(!by&&(m=line.match(FIELD))){const k=m[1].toLowerCase(),v=m[2];if(k==='when'||k==='kind'||k==='link'){f[k]=v;continue}if(!v)continue;if(k==='from'){f.from.push({name:v,who:'',did:'',why:'',guess:false});continue}
-   if(!f.from.length){errors.push(`“${f.title}” has a ${k.toUpperCase()} line but no FROM line above it. Say which piece or version it came from.`);continue}const s=f.from[f.from.length-1];if(k==='sure')s.guess=/guess|not sure|unsure|maybe|\bno\b/i.test(v);else s[k]=v;continue}
+  if(!by&&(m=line.match(FIELD))){const k=m[1].toLowerCase(),v=m[2];if(k==='when'||k==='kind'||k==='link'){f[k]=v;continue}if(!v)continue;if(k==='from'){if(f.shut)f.from.forEach(s=>{s.open=false});f.shut=false;f.from.push({open:true,name:v,who:'',did:'',why:'',guess:false});continue}
+   if(!f.from.length){errors.push(`“${f.title}” has a ${k.toUpperCase()} line but no FROM line above it. Say which piece or version it came from.`);continue}// several FROM lines in a row share what's written under them
+   let g=f.from.length-1;while(g>0&&f.from[g-1].open)g--;f.from.slice(g).forEach(s=>{if(k==='sure')s.guess=/guess|not sure|unsure|maybe|\bno\b/i.test(v);else s[k]=v});f.from.slice(0,g).forEach(s=>{s.open=false});f.shut=true;continue}
   if(!by&&!f.p.length)f.bare=true;f.p.push({by:by||'o',r:runs(line,by||'o')})}
  if(lost&&files.length)notes.push('The lines before the first piece that aren’t TITLE, BY, ANSWERS or IN SHORT were left out.');
  const texts=files.filter(x=>x.text);
@@ -35,7 +36,7 @@ const read=raw=>{
   x.n=x.p.reduce((a,p)=>a+p.r.reduce((b,[t])=>b+letters(t),0),0);if(!x.n&&x.title)errors.push(`“${x.title}” has no words yet. Start a line with “ME:”, “AI:” or “OTHER:”.`);
   if(x.bare)notes.push(`Some words in “${x.title}” don’t say who wrote them, so they’re gray. Start the line with “ME:”, “AI:” or “OTHER:”.`)});
  files.forEach((x,i)=>{x.steps=x.from.map(s=>{const k=key(s.name),before=files.slice(0,i).filter(y=>!y.out);let g=before.find(y=>key(y.title)===k);if(!g){const near=before.filter(y=>key(y.title).startsWith(k)||k.startsWith(key(y.title)));if(near.length===1)g=near[0]}
-  if(!g){errors.push(`“${x.title}” says it came from “${s.name}”, but nothing above it has that name.`);return null}return{...s,name:g.title,from:g.id}}).filter(Boolean)});
+  if(!g){errors.push(`“${x.title}” says it came from “${s.name}”, but nothing above it has that name.`);return null}return{who:s.who,did:s.did,why:s.why,guess:s.guess,name:g.title,from:g.id}}).filter(Boolean)});
  const total=files.reduce((a,x)=>a+(x.n||0),0);if(total>MAX)errors.push(`That’s ${total.toLocaleString('en-US')} letters, and the cloud can hold ${MAX.toLocaleString('en-US')}. Keep the parts that mattered.`);
  return{...top,files,errors,notes:[...new Set(notes)],letters:total}};
 const letters=t=>(t.match(/[\p{L}\p{N}]/gu)||[]).length;
