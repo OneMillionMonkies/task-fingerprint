@@ -22,7 +22,7 @@ WHEN: Saturday, 9 AM
 KIND: Message
 ME: words I typed or said
 AI: words an AI wrote
-OTHER: words by somebody else, or by nobody knows who
+OTHER: words by somebody else, or when nobody knows whose they are
 
 == KEPT OUT: what kind of thing it was, if I'm fine with saying that
 
