@@ -62,6 +62,9 @@ The rest of the labels are in [`ask-your-ai.txt`](ask-your-ai.txt), and [the lon
 - `node source/make.js my-fingerprint.txt` writes the record. It also makes the picture if you've installed `@napi-rs/canvas`.
 - `node source/test.js` runs the checks. `node source/build.js` puts the page back together after a change in `source/`.
 - Two pieces are joined when they share words in a row: three if you said one led to the other, five if you didn't.
-- The two typefaces are IBM Plex Mono and Roboto Mono. Their licenses are in `source/type/`.
+
+## Reuse it
+
+The kit is free to use, change and share under the [MIT license](LICENSE). The two typefaces inside it, IBM Plex Mono and Roboto Mono, keep their own licenses, which are in [`source/type/`](source/type). What you make with the kit is yours.
 
 This comes from [One Million Monkies](https://onemillionmonkies.com).
